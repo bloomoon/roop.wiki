@@ -24,10 +24,8 @@ Mac
 
 pip install onnxruntime-silicon
 
-[Having trouble?](https://github.com/s0md3v/roop/wiki/Troubleshooting)
+
 Intel
 
     pip uninstall onnxruntime
     install the intel-specific onnxruntime called [OpenVINO](https://onnxruntime.ai/docs/execution-providers/OpenVINO-ExecutionProvider.html#install)
-
-[Having trouble?](https://github.com/s0md3v/roop/wiki/Troubleshooting)
